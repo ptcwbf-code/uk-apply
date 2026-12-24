@@ -3108,6 +3108,974 @@ const SUBJ_REQ = {
  "bristol|Film and Television": {
   "kind": "none"
  },
+ "leeds|Accounting and Finance": {
+  "kind": "none"
+ },
+ "leeds|Actuarial Mathematics": {
+  "kind": "partial",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false,
+  "unknown": 1
+ },
+ "leeds|Aeronautical and Aerospace Engineering": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [
+   {
+    "n": 1,
+    "of": [
+     "物理",
+     "化学"
+    ],
+    "min": null
+   }
+  ],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "leeds|Business Management": {
+  "kind": "none"
+ },
+ "leeds|Business Economics": {
+  "kind": "none"
+ },
+ "leeds|Chemistry": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "化学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "leeds|Computer Science": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "leeds|Computer Science (Artificial Intelligence)": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "leeds|Economics": {
+  "kind": "none"
+ },
+ "leeds|Economics and Finance": {
+  "kind": "none"
+ },
+ "leeds|Electronic and Electrical Engineering": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "leeds|Food Science and Nutrition": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "生物"
+    ],
+    "min": null
+   },
+   {
+    "any": [
+     "化学"
+    ],
+    "min": null
+   },
+   {
+    "any": [
+     "物理"
+    ],
+    "min": null
+   },
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "leeds|International Business": {
+  "kind": "none"
+ },
+ "leeds|Law": {
+  "kind": "none"
+ },
+ "leeds|Marketing": {
+  "kind": "none"
+ },
+ "leeds|Mathematics": {
+  "kind": "partial",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false,
+  "unknown": 1
+ },
+ "leeds|Mechanical Engineering": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [
+   {
+    "n": 1,
+    "of": [
+     "物理",
+     "化学"
+    ],
+    "min": null
+   }
+  ],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "leeds|Physics": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   },
+   {
+    "any": [
+     "物理"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "leeds|Psychology": {
+  "kind": "rules",
+  "need": [],
+  "pick": [
+   {
+    "n": 1,
+    "of": [
+     "生物",
+     "化学",
+     "物理",
+     "数学",
+     "计算机",
+     "经济",
+     "地理",
+     "心理学"
+    ],
+    "min": null
+   }
+  ],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "leeds|Education": {
+  "kind": "none"
+ },
+ "birmingham|Accounting and Finance": {
+  "kind": "none"
+ },
+ "birmingham|Business Management": {
+  "kind": "none"
+ },
+ "birmingham|Economics": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "birmingham|Money, Banking and Finance": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "birmingham|International Business": {
+  "kind": "none"
+ },
+ "birmingham|Marketing": {
+  "kind": "none"
+ },
+ "birmingham|Computer Science": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "birmingham|Artificial Intelligence (AI) and Computer Science": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "birmingham|Mathematics": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学",
+     "高数"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "birmingham|Mathematics, Statistics and Data Science": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学",
+     "高数"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "birmingham|Mechanical Engineering": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "birmingham|Electronic and Electrical Engineering": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "birmingham|Chemical Engineering": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [
+   {
+    "n": 1,
+    "of": [
+     "化学",
+     "物理"
+    ],
+    "min": null
+   }
+  ],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "birmingham|Civil Engineering": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "birmingham|Aerospace Engineering": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [
+   {
+    "n": 1,
+    "of": [
+     "高数",
+     "物理",
+     "化学",
+     "计算机"
+    ],
+    "min": null
+   }
+  ],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "birmingham|Chemistry": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "化学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "birmingham|Biological Sciences": {
+  "kind": "partial",
+  "need": [
+   {
+    "any": [
+     "生物"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false,
+  "unknown": 1
+ },
+ "birmingham|Biochemistry": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "化学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [
+   {
+    "n": 1,
+    "of": [
+     "高数",
+     "数学",
+     "物理",
+     "生物"
+    ],
+    "min": null
+   }
+  ],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "birmingham|Law": {
+  "kind": "none"
+ },
+ "birmingham|International Relations": {
+  "kind": "none"
+ },
+ "birmingham|English Literature": {
+  "kind": "none"
+ },
+ "birmingham|Digital Media and Communications": {
+  "kind": "none"
+ },
+ "birmingham|Education": {
+  "kind": "none"
+ },
+ "glasgow|Accountancy & Finance": {
+  "kind": "partial",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false,
+  "unknown": 1
+ },
+ "glasgow|Aeronautical Engineering": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [
+   {
+    "n": 1,
+    "of": [
+     "物理",
+     "艺术与设计"
+    ],
+    "min": "B"
+   }
+  ],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Artificial Intelligence": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Biochemistry": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "化学"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Biological Sciences": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "生物",
+     "化学"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Business & Management": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "历史",
+     "英语文学",
+     "英语语言",
+     "哲学",
+     "宗教研究",
+     "古典文明",
+     "艺术史",
+     "现代语言"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Business Economics": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "历史",
+     "英语文学",
+     "英语语言",
+     "哲学",
+     "宗教研究",
+     "古典文明",
+     "艺术史",
+     "现代语言"
+    ],
+    "min": null
+   },
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Chemistry": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "化学"
+    ],
+    "min": null
+   },
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Civil Engineering": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": "B"
+   }
+  ],
+  "pick": [
+   {
+    "n": 1,
+    "of": [
+     "物理",
+     "艺术与设计"
+    ],
+    "min": "B"
+   }
+  ],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Computing Science": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Economics": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "历史",
+     "英语文学",
+     "英语语言",
+     "哲学",
+     "宗教研究",
+     "古典文明",
+     "艺术史",
+     "现代语言"
+    ],
+    "min": "B"
+   },
+   {
+    "any": [
+     "数学"
+    ],
+    "min": "B"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Electronics & Electrical Engineering": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [
+   {
+    "n": 1,
+    "of": [
+     "物理",
+     "艺术与设计"
+    ],
+    "min": "B"
+   }
+  ],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|English Literature": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "历史",
+     "英语文学",
+     "英语语言",
+     "哲学",
+     "宗教研究",
+     "古典文明",
+     "艺术史",
+     "现代语言"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Film & Television Studies": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "历史",
+     "英语文学",
+     "英语语言",
+     "哲学",
+     "宗教研究",
+     "古典文明",
+     "艺术史",
+     "现代语言"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Finance": {
+  "kind": "partial",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false,
+  "unknown": 1
+ },
+ "glasgow|History": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "历史",
+     "英语文学",
+     "英语语言",
+     "哲学",
+     "宗教研究",
+     "古典文明",
+     "艺术史",
+     "现代语言"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|International Relations": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "历史",
+     "英语文学",
+     "英语语言",
+     "哲学",
+     "宗教研究",
+     "古典文明",
+     "艺术史",
+     "现代语言"
+    ],
+    "min": "B"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Common Law": {
+  "kind": "partial",
+  "need": [
+   {
+    "any": [
+     "历史",
+     "英语文学",
+     "英语语言",
+     "哲学",
+     "宗教研究",
+     "古典文明",
+     "艺术史",
+     "现代语言"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false,
+  "unknown": 1
+ },
+ "glasgow|Mathematics": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Mechanical Engineering": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [
+   {
+    "n": 1,
+    "of": [
+     "物理",
+     "艺术与设计"
+    ],
+    "min": "B"
+   }
+  ],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Physics": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": null
+   },
+   {
+    "any": [
+     "物理"
+    ],
+    "min": null
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
+ "glasgow|Psychology": {
+  "kind": "none"
+ },
+ "glasgow|Statistics & Data Analytics": {
+  "kind": "rules",
+  "need": [
+   {
+    "any": [
+     "数学"
+    ],
+    "min": "A"
+   }
+  ],
+  "pick": [],
+  "excl": [],
+  "starIn": null,
+  "approx": false
+ },
  "hku|MBBS": {
   "kind": "rules",
   "need": [
